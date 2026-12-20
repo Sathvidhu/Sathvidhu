@@ -1,0 +1,475 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="668" viewBox="0 0 548 668" font-family="Segoe UI,Arial,sans-serif">
+<title>3D contribution calendar · 21 Dec 2025 – 20 Dec 2026 · 217 contributions</title>
+<defs>
+<g id="c0">
+<path fill="#170f19" d="M0 -5l9 9v5l-9-9Z"/>
+<path fill="#211720" d="M9 4l14.4-2v5L9 9Z"/>
+<path fill="#32232f" stroke="#835864" stroke-opacity=".4" stroke-width=".65" d="M0 -5l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c1">
+<path fill="#570b24" d="M0 -24l9 9v24l-9-9Z"/>
+<path fill="#840f2a" d="M9 -15l14.4-2v24L9 9Z"/>
+<path fill="#ad2540" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -24l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c2">
+<path fill="#570b24" d="M0 -32l9 9v32l-9-9Z"/>
+<path fill="#840f2a" d="M9 -23l14.4-2v32L9 9Z"/>
+<path fill="#ad2540" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -32l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c3">
+<path fill="#840a29" d="M0 -38l9 9v38l-9-9Z"/>
+<path fill="#c11336" d="M9 -29l14.4-2v38L9 9Z"/>
+<path fill="#ed2946" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -38l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c4">
+<path fill="#840a29" d="M0 -43l9 9v43l-9-9Z"/>
+<path fill="#c11336" d="M9 -34l14.4-2v43L9 9Z"/>
+<path fill="#ed2946" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -43l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c5">
+<path fill="#840a29" d="M0 -48l9 9v48l-9-9Z"/>
+<path fill="#c11336" d="M9 -39l14.4-2v48L9 9Z"/>
+<path fill="#ed2946" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -48l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c6">
+<path fill="#9d0d2f" d="M0 -52l9 9v52l-9-9Z"/>
+<path fill="#ed1e3e" d="M9 -43l14.4-2v52L9 9Z"/>
+<path fill="#ff5965" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -52l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c7">
+<path fill="#9d0d2f" d="M0 -55l9 9v55l-9-9Z"/>
+<path fill="#ed1e3e" d="M9 -46l14.4-2v55L9 9Z"/>
+<path fill="#ff5965" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -55l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c8">
+<path fill="#9d0d2f" d="M0 -59l9 9v59l-9-9Z"/>
+<path fill="#ed1e3e" d="M9 -50l14.4-2v59L9 9Z"/>
+<path fill="#ff5965" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -59l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c9">
+<path fill="#9d0d2f" d="M0 -62l9 9v62l-9-9Z"/>
+<path fill="#ed1e3e" d="M9 -53l14.4-2v62L9 9Z"/>
+<path fill="#ff5965" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -62l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c16">
+<path fill="#bb1330" d="M0 -81l9 9v81l-9-9Z"/>
+<path fill="#ff3a49" d="M9 -72l14.4-2v81L9 9Z"/>
+<path fill="#ffb0a0" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -81l14.4-2 9 9-14.4 2Z"/>
+</g>
+<g id="c19">
+<path fill="#bb1330" d="M0 -88l9 9v88l-9-9Z"/>
+<path fill="#ff3a49" d="M9 -79l14.4-2v88L9 9Z"/>
+<path fill="#ffb0a0" stroke="#ffdad2" stroke-opacity=".4" stroke-width=".65" d="M0 -88l14.4-2 9 9-14.4 2Z"/>
+</g>
+<linearGradient id="panel" x2=".96" y2=".42"><stop stop-color="#300b16"/><stop offset=".5" stop-color="#110d13"/><stop offset="1" stop-color="#09090e"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#c41734" stop-opacity=".23"/><stop offset="1" stop-color="#650922" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect x="1" y="1" width="546" height="666" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="548" height="668" fill="url(#panel)"/>
+<ellipse cx="448" cy="334" rx="330" ry="245" fill="url(#halo)"/>
+<g transform="translate(548 0) scale(-1 1)" stroke="#fd4158" stroke-width="1.4" fill="none" opacity=".31">
+<path d="M0 0L171 29M0 0L128 65M0 0L88 111M0 0L28 140M0 0L5 176M3 26Q5 22 10 23Q12 16 19 16Q20 10 28 9Q28 4 31 0M1 56Q7 50 11 55Q13 40 30 38Q33 27 50 25Q53 12 64 11Q66 4 72 0M2 87Q10 77 17 85Q23 64 47 59Q58 42 81 40Q85 20 107 18Q107 8 119 0M3 129Q12 112 25 125Q32 93 66 83Q80 57 116 57Q126 32 163 28"/>
+</g>
+<path d="M30 37h29" stroke="#ff3546" stroke-width="6"/>
+<text x="73" y="46" font-size="26" font-weight="700" fill="#fff5f4">3D contribution calendar</text>
+<text x="30" y="77" font-size="19" fill="#efb9bd">21 Dec 2025 – 20 Dec 2026</text>
+<use href="#c0" x="423" y="188.0"><title>2026-06-14 · 0</title></use>
+<use href="#c0" x="433" y="198.0"><title>2026-06-15 · 0</title></use>
+<use href="#c0" x="443" y="208.0"><title>2026-06-16 · 0</title></use>
+<use href="#c0" x="453" y="218.0"><title>2026-06-17 · 0</title></use>
+<use href="#c0" x="463" y="228.0"><title>2026-06-18 · 0</title></use>
+<use href="#c0" x="473" y="238.0"><title>2026-06-19 · 0</title></use>
+<use href="#c0" x="483" y="248.0"><title>2026-06-20 · 0</title></use>
+<use href="#c0" x="407" y="190.2"><title>2026-06-07 · 0</title></use>
+<use href="#c0" x="417" y="200.2"><title>2026-06-08 · 0</title></use>
+<use href="#c0" x="427" y="210.2"><title>2026-06-09 · 0</title></use>
+<use href="#c0" x="437" y="220.2"><title>2026-06-10 · 0</title></use>
+<use href="#c0" x="447" y="230.2"><title>2026-06-11 · 0</title></use>
+<use href="#c0" x="457" y="240.2"><title>2026-06-12 · 0</title></use>
+<use href="#c0" x="467" y="250.2"><title>2026-06-13 · 0</title></use>
+<use href="#c0" x="391" y="192.4"><title>2026-05-31 · 0</title></use>
+<use href="#c0" x="401" y="202.4"><title>2026-06-01 · 0</title></use>
+<use href="#c0" x="411" y="212.4"><title>2026-06-02 · 0</title></use>
+<use href="#c0" x="421" y="222.4"><title>2026-06-03 · 0</title></use>
+<use href="#c0" x="431" y="232.4"><title>2026-06-04 · 0</title></use>
+<use href="#c0" x="441" y="242.4"><title>2026-06-05 · 0</title></use>
+<use href="#c0" x="451" y="252.4"><title>2026-06-06 · 0</title></use>
+<use href="#c0" x="375" y="194.6"><title>2026-05-24 · 0</title></use>
+<use href="#c0" x="385" y="204.6"><title>2026-05-25 · 0</title></use>
+<use href="#c0" x="395" y="214.6"><title>2026-05-26 · 0</title></use>
+<use href="#c0" x="405" y="224.6"><title>2026-05-27 · 0</title></use>
+<use href="#c0" x="415" y="234.6"><title>2026-05-28 · 0</title></use>
+<use href="#c0" x="425" y="244.6"><title>2026-05-29 · 0</title></use>
+<use href="#c0" x="435" y="254.6"><title>2026-05-30 · 0</title></use>
+<use href="#c0" x="359" y="196.8"><title>2026-05-17 · 0</title></use>
+<use href="#c0" x="369" y="206.8"><title>2026-05-18 · 0</title></use>
+<use href="#c0" x="379" y="216.8"><title>2026-05-19 · 0</title></use>
+<use href="#c0" x="389" y="226.8"><title>2026-05-20 · 0</title></use>
+<use href="#c0" x="399" y="236.8"><title>2026-05-21 · 0</title></use>
+<use href="#c0" x="409" y="246.8"><title>2026-05-22 · 0</title></use>
+<use href="#c0" x="419" y="256.8"><title>2026-05-23 · 0</title></use>
+<use href="#c0" x="343" y="199.0"><title>2026-05-10 · 0</title></use>
+<use href="#c0" x="353" y="209.0"><title>2026-05-11 · 0</title></use>
+<use href="#c0" x="363" y="219.0"><title>2026-05-12 · 0</title></use>
+<use href="#c0" x="373" y="229.0"><title>2026-05-13 · 0</title></use>
+<use href="#c0" x="383" y="239.0"><title>2026-05-14 · 0</title></use>
+<use href="#c0" x="393" y="249.0"><title>2026-05-15 · 0</title></use>
+<use href="#c0" x="403" y="259.0"><title>2026-05-16 · 0</title></use>
+<use href="#c0" x="327" y="201.2"><title>2026-05-03 · 0</title></use>
+<use href="#c0" x="337" y="211.2"><title>2026-05-04 · 0</title></use>
+<use href="#c0" x="347" y="221.2"><title>2026-05-05 · 0</title></use>
+<use href="#c0" x="357" y="231.2"><title>2026-05-06 · 0</title></use>
+<use href="#c0" x="367" y="241.2"><title>2026-05-07 · 0</title></use>
+<use href="#c2" x="377" y="251.2"><title>2026-05-08 · 2</title></use>
+<use href="#c1" x="387" y="261.2"><title>2026-05-09 · 1</title></use>
+<use href="#c0" x="311" y="203.4"><title>2026-04-26 · 0</title></use>
+<use href="#c0" x="321" y="213.4"><title>2026-04-27 · 0</title></use>
+<use href="#c0" x="331" y="223.4"><title>2026-04-28 · 0</title></use>
+<use href="#c0" x="341" y="233.4"><title>2026-04-29 · 0</title></use>
+<use href="#c0" x="351" y="243.4"><title>2026-04-30 · 0</title></use>
+<use href="#c0" x="361" y="253.4"><title>2026-05-01 · 0</title></use>
+<use href="#c0" x="371" y="263.4"><title>2026-05-02 · 0</title></use>
+<use href="#c0" x="295" y="205.6"><title>2026-04-19 · 0</title></use>
+<use href="#c0" x="305" y="215.6"><title>2026-04-20 · 0</title></use>
+<use href="#c0" x="315" y="225.6"><title>2026-04-21 · 0</title></use>
+<use href="#c0" x="325" y="235.6"><title>2026-04-22 · 0</title></use>
+<use href="#c0" x="335" y="245.6"><title>2026-04-23 · 0</title></use>
+<use href="#c0" x="345" y="255.6"><title>2026-04-24 · 0</title></use>
+<use href="#c0" x="355" y="265.6"><title>2026-04-25 · 0</title></use>
+<use href="#c0" x="279" y="207.8"><title>2026-04-12 · 0</title></use>
+<use href="#c0" x="289" y="217.8"><title>2026-04-13 · 0</title></use>
+<use href="#c0" x="299" y="227.8"><title>2026-04-14 · 0</title></use>
+<use href="#c0" x="309" y="237.8"><title>2026-04-15 · 0</title></use>
+<use href="#c0" x="319" y="247.8"><title>2026-04-16 · 0</title></use>
+<use href="#c0" x="329" y="257.8"><title>2026-04-17 · 0</title></use>
+<use href="#c0" x="339" y="267.8"><title>2026-04-18 · 0</title></use>
+<use href="#c0" x="263" y="210.0"><title>2026-04-05 · 0</title></use>
+<use href="#c0" x="273" y="220.0"><title>2026-04-06 · 0</title></use>
+<use href="#c0" x="283" y="230.0"><title>2026-04-07 · 0</title></use>
+<use href="#c0" x="293" y="240.0"><title>2026-04-08 · 0</title></use>
+<use href="#c0" x="303" y="250.0"><title>2026-04-09 · 0</title></use>
+<use href="#c0" x="313" y="260.0"><title>2026-04-10 · 0</title></use>
+<use href="#c0" x="323" y="270.0"><title>2026-04-11 · 0</title></use>
+<use href="#c0" x="247" y="212.2"><title>2026-03-29 · 0</title></use>
+<use href="#c0" x="257" y="222.2"><title>2026-03-30 · 0</title></use>
+<use href="#c0" x="267" y="232.2"><title>2026-03-31 · 0</title></use>
+<use href="#c0" x="277" y="242.2"><title>2026-04-01 · 0</title></use>
+<use href="#c0" x="287" y="252.2"><title>2026-04-02 · 0</title></use>
+<use href="#c0" x="297" y="262.2"><title>2026-04-03 · 0</title></use>
+<use href="#c0" x="307" y="272.2"><title>2026-04-04 · 0</title></use>
+<use href="#c0" x="231" y="214.4"><title>2026-03-22 · 0</title></use>
+<use href="#c0" x="241" y="224.4"><title>2026-03-23 · 0</title></use>
+<use href="#c0" x="251" y="234.4"><title>2026-03-24 · 0</title></use>
+<use href="#c0" x="261" y="244.4"><title>2026-03-25 · 0</title></use>
+<use href="#c0" x="271" y="254.4"><title>2026-03-26 · 0</title></use>
+<use href="#c0" x="281" y="264.4"><title>2026-03-27 · 0</title></use>
+<use href="#c0" x="291" y="274.4"><title>2026-03-28 · 0</title></use>
+<use href="#c2" x="215" y="216.6"><title>2026-03-15 · 2</title></use>
+<use href="#c8" x="225" y="226.6"><title>2026-03-16 · 8</title></use>
+<use href="#c0" x="235" y="236.6"><title>2026-03-17 · 0</title></use>
+<use href="#c0" x="245" y="246.6"><title>2026-03-18 · 0</title></use>
+<use href="#c0" x="255" y="256.6"><title>2026-03-19 · 0</title></use>
+<use href="#c0" x="265" y="266.6"><title>2026-03-20 · 0</title></use>
+<use href="#c0" x="275" y="276.6"><title>2026-03-21 · 0</title></use>
+<use href="#c0" x="199" y="218.8"><title>2026-03-08 · 0</title></use>
+<use href="#c0" x="209" y="228.8"><title>2026-03-09 · 0</title></use>
+<use href="#c0" x="219" y="238.8"><title>2026-03-10 · 0</title></use>
+<use href="#c0" x="229" y="248.8"><title>2026-03-11 · 0</title></use>
+<use href="#c0" x="239" y="258.8"><title>2026-03-12 · 0</title></use>
+<use href="#c0" x="249" y="268.8"><title>2026-03-13 · 0</title></use>
+<use href="#c1" x="259" y="278.8"><title>2026-03-14 · 1</title></use>
+<use href="#c0" x="183" y="221.0"><title>2026-03-01 · 0</title></use>
+<use href="#c0" x="193" y="231.0"><title>2026-03-02 · 0</title></use>
+<use href="#c0" x="203" y="241.0"><title>2026-03-03 · 0</title></use>
+<use href="#c0" x="213" y="251.0"><title>2026-03-04 · 0</title></use>
+<use href="#c0" x="223" y="261.0"><title>2026-03-05 · 0</title></use>
+<use href="#c0" x="233" y="271.0"><title>2026-03-06 · 0</title></use>
+<use href="#c0" x="243" y="281.0"><title>2026-03-07 · 0</title></use>
+<use href="#c0" x="167" y="223.2"><title>2026-02-22 · 0</title></use>
+<use href="#c4" x="177" y="233.2"><title>2026-02-23 · 4</title></use>
+<use href="#c0" x="187" y="243.2"><title>2026-02-24 · 0</title></use>
+<use href="#c0" x="197" y="253.2"><title>2026-02-25 · 0</title></use>
+<use href="#c0" x="207" y="263.2"><title>2026-02-26 · 0</title></use>
+<use href="#c0" x="217" y="273.2"><title>2026-02-27 · 0</title></use>
+<use href="#c0" x="227" y="283.2"><title>2026-02-28 · 0</title></use>
+<use href="#c0" x="151" y="225.4"><title>2026-02-15 · 0</title></use>
+<use href="#c0" x="161" y="235.4"><title>2026-02-16 · 0</title></use>
+<use href="#c3" x="171" y="245.4"><title>2026-02-17 · 3</title></use>
+<use href="#c0" x="181" y="255.4"><title>2026-02-18 · 0</title></use>
+<use href="#c0" x="191" y="265.4"><title>2026-02-19 · 0</title></use>
+<use href="#c0" x="201" y="275.4"><title>2026-02-20 · 0</title></use>
+<use href="#c0" x="211" y="285.4"><title>2026-02-21 · 0</title></use>
+<use href="#c0" x="135" y="227.6"><title>2026-02-08 · 0</title></use>
+<use href="#c0" x="145" y="237.6"><title>2026-02-09 · 0</title></use>
+<use href="#c0" x="155" y="247.6"><title>2026-02-10 · 0</title></use>
+<use href="#c0" x="165" y="257.6"><title>2026-02-11 · 0</title></use>
+<use href="#c0" x="175" y="267.6"><title>2026-02-12 · 0</title></use>
+<use href="#c0" x="185" y="277.6"><title>2026-02-13 · 0</title></use>
+<use href="#c0" x="195" y="287.6"><title>2026-02-14 · 0</title></use>
+<use href="#c0" x="119" y="229.8"><title>2026-02-01 · 0</title></use>
+<use href="#c0" x="129" y="239.8"><title>2026-02-02 · 0</title></use>
+<use href="#c0" x="139" y="249.8"><title>2026-02-03 · 0</title></use>
+<use href="#c0" x="149" y="259.8"><title>2026-02-04 · 0</title></use>
+<use href="#c0" x="159" y="269.8"><title>2026-02-05 · 0</title></use>
+<use href="#c0" x="169" y="279.8"><title>2026-02-06 · 0</title></use>
+<use href="#c0" x="179" y="289.8"><title>2026-02-07 · 0</title></use>
+<use href="#c0" x="103" y="232.0"><title>2026-01-25 · 0</title></use>
+<use href="#c0" x="113" y="242.0"><title>2026-01-26 · 0</title></use>
+<use href="#c0" x="123" y="252.0"><title>2026-01-27 · 0</title></use>
+<use href="#c0" x="133" y="262.0"><title>2026-01-28 · 0</title></use>
+<use href="#c0" x="143" y="272.0"><title>2026-01-29 · 0</title></use>
+<use href="#c0" x="153" y="282.0"><title>2026-01-30 · 0</title></use>
+<use href="#c0" x="163" y="292.0"><title>2026-01-31 · 0</title></use>
+<use href="#c0" x="87" y="234.2"><title>2026-01-18 · 0</title></use>
+<use href="#c0" x="97" y="244.2"><title>2026-01-19 · 0</title></use>
+<use href="#c0" x="107" y="254.2"><title>2026-01-20 · 0</title></use>
+<use href="#c0" x="117" y="264.2"><title>2026-01-21 · 0</title></use>
+<use href="#c0" x="127" y="274.2"><title>2026-01-22 · 0</title></use>
+<use href="#c0" x="137" y="284.2"><title>2026-01-23 · 0</title></use>
+<use href="#c0" x="147" y="294.2"><title>2026-01-24 · 0</title></use>
+<use href="#c1" x="71" y="236.4"><title>2026-01-11 · 1</title></use>
+<use href="#c0" x="81" y="246.4"><title>2026-01-12 · 0</title></use>
+<use href="#c0" x="91" y="256.4"><title>2026-01-13 · 0</title></use>
+<use href="#c0" x="101" y="266.4"><title>2026-01-14 · 0</title></use>
+<use href="#c0" x="111" y="276.4"><title>2026-01-15 · 0</title></use>
+<use href="#c0" x="121" y="286.4"><title>2026-01-16 · 0</title></use>
+<use href="#c0" x="131" y="296.4"><title>2026-01-17 · 0</title></use>
+<use href="#c1" x="55" y="238.6"><title>2026-01-04 · 1</title></use>
+<use href="#c4" x="65" y="248.6"><title>2026-01-05 · 4</title></use>
+<use href="#c4" x="75" y="258.6"><title>2026-01-06 · 4</title></use>
+<use href="#c3" x="85" y="268.6"><title>2026-01-07 · 3</title></use>
+<use href="#c2" x="95" y="278.6"><title>2026-01-08 · 2</title></use>
+<use href="#c0" x="105" y="288.6"><title>2026-01-09 · 0</title></use>
+<use href="#c0" x="115" y="298.6"><title>2026-01-10 · 0</title></use>
+<use href="#c0" x="39" y="240.8"><title>2025-12-28 · 0</title></use>
+<use href="#c0" x="49" y="250.8"><title>2025-12-29 · 0</title></use>
+<use href="#c0" x="59" y="260.8"><title>2025-12-30 · 0</title></use>
+<use href="#c0" x="69" y="270.8"><title>2025-12-31 · 0</title></use>
+<use href="#c0" x="79" y="280.8"><title>2026-01-01 · 0</title></use>
+<use href="#c0" x="89" y="290.8"><title>2026-01-02 · 0</title></use>
+<use href="#c0" x="99" y="300.8"><title>2026-01-03 · 0</title></use>
+<use href="#c0" x="23" y="243.0"><title>2025-12-21 · 0</title></use>
+<use href="#c0" x="33" y="253.0"><title>2025-12-22 · 0</title></use>
+<use href="#c0" x="43" y="263.0"><title>2025-12-23 · 0</title></use>
+<use href="#c0" x="53" y="273.0"><title>2025-12-24 · 0</title></use>
+<use href="#c0" x="63" y="283.0"><title>2025-12-25 · 0</title></use>
+<use href="#c0" x="73" y="293.0"><title>2025-12-26 · 0</title></use>
+<use href="#c0" x="83" y="303.0"><title>2025-12-27 · 0</title></use>
+<path d="M467 267.4l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="474" y="292.4" fill="#eacbd1" font-size="18" text-anchor="middle">Jun</text>
+<path d="M387 278.4l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="394" y="303.4" fill="#eacbd1" font-size="18" text-anchor="middle">May</text>
+<path d="M323 287.2l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="330" y="312.2" fill="#eacbd1" font-size="18" text-anchor="middle">Apr</text>
+<path d="M259 296.0l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="266" y="321.0" fill="#eacbd1" font-size="18" text-anchor="middle">Mar</text>
+<path d="M195 304.8l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="202" y="329.8" fill="#eacbd1" font-size="18" text-anchor="middle">Feb</text>
+<path d="M115 315.8l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="122" y="340.8" fill="#eacbd1" font-size="18" text-anchor="middle">Jan</text>
+<use href="#c16" x="439" y="463.8"><title>2026-12-20 · 16</title></use>
+<use href="#c19" x="423" y="466.0"><title>2026-12-13 · 19</title></use>
+<use href="#c1" x="433" y="476.0"><title>2026-12-14 · 1</title></use>
+<use href="#c6" x="443" y="486.0"><title>2026-12-15 · 6</title></use>
+<use href="#c5" x="453" y="496.0"><title>2026-12-16 · 5</title></use>
+<use href="#c0" x="463" y="506.0"><title>2026-12-17 · 0</title></use>
+<use href="#c0" x="473" y="516.0"><title>2026-12-18 · 0</title></use>
+<use href="#c0" x="483" y="526.0"><title>2026-12-19 · 0</title></use>
+<use href="#c0" x="407" y="468.2"><title>2026-12-06 · 0</title></use>
+<use href="#c0" x="417" y="478.2"><title>2026-12-07 · 0</title></use>
+<use href="#c0" x="427" y="488.2"><title>2026-12-08 · 0</title></use>
+<use href="#c3" x="437" y="498.2"><title>2026-12-09 · 3</title></use>
+<use href="#c6" x="447" y="508.2"><title>2026-12-10 · 6</title></use>
+<use href="#c9" x="457" y="518.2"><title>2026-12-11 · 9</title></use>
+<use href="#c4" x="467" y="528.2"><title>2026-12-12 · 4</title></use>
+<use href="#c8" x="391" y="470.4"><title>2026-11-29 · 8</title></use>
+<use href="#c0" x="401" y="480.4"><title>2026-11-30 · 0</title></use>
+<use href="#c2" x="411" y="490.4"><title>2026-12-01 · 2</title></use>
+<use href="#c3" x="421" y="500.4"><title>2026-12-02 · 3</title></use>
+<use href="#c0" x="431" y="510.4"><title>2026-12-03 · 0</title></use>
+<use href="#c3" x="441" y="520.4"><title>2026-12-04 · 3</title></use>
+<use href="#c0" x="451" y="530.4"><title>2026-12-05 · 0</title></use>
+<use href="#c0" x="375" y="472.6"><title>2026-11-22 · 0</title></use>
+<use href="#c0" x="385" y="482.6"><title>2026-11-23 · 0</title></use>
+<use href="#c0" x="395" y="492.6"><title>2026-11-24 · 0</title></use>
+<use href="#c4" x="405" y="502.6"><title>2026-11-25 · 4</title></use>
+<use href="#c0" x="415" y="512.6"><title>2026-11-26 · 0</title></use>
+<use href="#c0" x="425" y="522.6"><title>2026-11-27 · 0</title></use>
+<use href="#c1" x="435" y="532.6"><title>2026-11-28 · 1</title></use>
+<use href="#c4" x="359" y="474.8"><title>2026-11-15 · 4</title></use>
+<use href="#c8" x="369" y="484.8"><title>2026-11-16 · 8</title></use>
+<use href="#c1" x="379" y="494.8"><title>2026-11-17 · 1</title></use>
+<use href="#c2" x="389" y="504.8"><title>2026-11-18 · 2</title></use>
+<use href="#c0" x="399" y="514.8"><title>2026-11-19 · 0</title></use>
+<use href="#c2" x="409" y="524.8"><title>2026-11-20 · 2</title></use>
+<use href="#c0" x="419" y="534.8"><title>2026-11-21 · 0</title></use>
+<use href="#c1" x="343" y="477.0"><title>2026-11-08 · 1</title></use>
+<use href="#c1" x="353" y="487.0"><title>2026-11-09 · 1</title></use>
+<use href="#c1" x="363" y="497.0"><title>2026-11-10 · 1</title></use>
+<use href="#c1" x="373" y="507.0"><title>2026-11-11 · 1</title></use>
+<use href="#c0" x="383" y="517.0"><title>2026-11-12 · 0</title></use>
+<use href="#c0" x="393" y="527.0"><title>2026-11-13 · 0</title></use>
+<use href="#c7" x="403" y="537.0"><title>2026-11-14 · 7</title></use>
+<use href="#c0" x="327" y="479.2"><title>2026-11-01 · 0</title></use>
+<use href="#c1" x="337" y="489.2"><title>2026-11-02 · 1</title></use>
+<use href="#c7" x="347" y="499.2"><title>2026-11-03 · 7</title></use>
+<use href="#c3" x="357" y="509.2"><title>2026-11-04 · 3</title></use>
+<use href="#c0" x="367" y="519.2"><title>2026-11-05 · 0</title></use>
+<use href="#c8" x="377" y="529.2"><title>2026-11-06 · 8</title></use>
+<use href="#c7" x="387" y="539.2"><title>2026-11-07 · 7</title></use>
+<use href="#c0" x="311" y="481.4"><title>2026-10-25 · 0</title></use>
+<use href="#c0" x="321" y="491.4"><title>2026-10-26 · 0</title></use>
+<use href="#c1" x="331" y="501.4"><title>2026-10-27 · 1</title></use>
+<use href="#c4" x="341" y="511.4"><title>2026-10-28 · 4</title></use>
+<use href="#c0" x="351" y="521.4"><title>2026-10-29 · 0</title></use>
+<use href="#c0" x="361" y="531.4"><title>2026-10-30 · 0</title></use>
+<use href="#c0" x="371" y="541.4"><title>2026-10-31 · 0</title></use>
+<use href="#c0" x="295" y="483.6"><title>2026-10-18 · 0</title></use>
+<use href="#c0" x="305" y="493.6"><title>2026-10-19 · 0</title></use>
+<use href="#c0" x="315" y="503.6"><title>2026-10-20 · 0</title></use>
+<use href="#c0" x="325" y="513.6"><title>2026-10-21 · 0</title></use>
+<use href="#c0" x="335" y="523.6"><title>2026-10-22 · 0</title></use>
+<use href="#c0" x="345" y="533.6"><title>2026-10-23 · 0</title></use>
+<use href="#c0" x="355" y="543.6"><title>2026-10-24 · 0</title></use>
+<use href="#c0" x="279" y="485.8"><title>2026-10-11 · 0</title></use>
+<use href="#c0" x="289" y="495.8"><title>2026-10-12 · 0</title></use>
+<use href="#c0" x="299" y="505.8"><title>2026-10-13 · 0</title></use>
+<use href="#c0" x="309" y="515.8"><title>2026-10-14 · 0</title></use>
+<use href="#c0" x="319" y="525.8"><title>2026-10-15 · 0</title></use>
+<use href="#c0" x="329" y="535.8"><title>2026-10-16 · 0</title></use>
+<use href="#c0" x="339" y="545.8"><title>2026-10-17 · 0</title></use>
+<use href="#c0" x="263" y="488.0"><title>2026-10-04 · 0</title></use>
+<use href="#c0" x="273" y="498.0"><title>2026-10-05 · 0</title></use>
+<use href="#c0" x="283" y="508.0"><title>2026-10-06 · 0</title></use>
+<use href="#c0" x="293" y="518.0"><title>2026-10-07 · 0</title></use>
+<use href="#c0" x="303" y="528.0"><title>2026-10-08 · 0</title></use>
+<use href="#c0" x="313" y="538.0"><title>2026-10-09 · 0</title></use>
+<use href="#c0" x="323" y="548.0"><title>2026-10-10 · 0</title></use>
+<use href="#c2" x="247" y="490.2"><title>2026-09-27 · 2</title></use>
+<use href="#c0" x="257" y="500.2"><title>2026-09-28 · 0</title></use>
+<use href="#c2" x="267" y="510.2"><title>2026-09-29 · 2</title></use>
+<use href="#c0" x="277" y="520.2"><title>2026-09-30 · 0</title></use>
+<use href="#c0" x="287" y="530.2"><title>2026-10-01 · 0</title></use>
+<use href="#c2" x="297" y="540.2"><title>2026-10-02 · 2</title></use>
+<use href="#c0" x="307" y="550.2"><title>2026-10-03 · 0</title></use>
+<use href="#c0" x="231" y="492.4"><title>2026-09-20 · 0</title></use>
+<use href="#c2" x="241" y="502.4"><title>2026-09-21 · 2</title></use>
+<use href="#c0" x="251" y="512.4"><title>2026-09-22 · 0</title></use>
+<use href="#c0" x="261" y="522.4"><title>2026-09-23 · 0</title></use>
+<use href="#c2" x="271" y="532.4"><title>2026-09-24 · 2</title></use>
+<use href="#c0" x="281" y="542.4"><title>2026-09-25 · 0</title></use>
+<use href="#c0" x="291" y="552.4"><title>2026-09-26 · 0</title></use>
+<use href="#c0" x="215" y="494.6"><title>2026-09-13 · 0</title></use>
+<use href="#c0" x="225" y="504.6"><title>2026-09-14 · 0</title></use>
+<use href="#c0" x="235" y="514.6"><title>2026-09-15 · 0</title></use>
+<use href="#c0" x="245" y="524.6"><title>2026-09-16 · 0</title></use>
+<use href="#c6" x="255" y="534.6"><title>2026-09-17 · 6</title></use>
+<use href="#c0" x="265" y="544.6"><title>2026-09-18 · 0</title></use>
+<use href="#c0" x="275" y="554.6"><title>2026-09-19 · 0</title></use>
+<use href="#c0" x="199" y="496.8"><title>2026-09-06 · 0</title></use>
+<use href="#c0" x="209" y="506.8"><title>2026-09-07 · 0</title></use>
+<use href="#c0" x="219" y="516.8"><title>2026-09-08 · 0</title></use>
+<use href="#c0" x="229" y="526.8"><title>2026-09-09 · 0</title></use>
+<use href="#c0" x="239" y="536.8"><title>2026-09-10 · 0</title></use>
+<use href="#c2" x="249" y="546.8"><title>2026-09-11 · 2</title></use>
+<use href="#c0" x="259" y="556.8"><title>2026-09-12 · 0</title></use>
+<use href="#c0" x="183" y="499.0"><title>2026-08-30 · 0</title></use>
+<use href="#c0" x="193" y="509.0"><title>2026-08-31 · 0</title></use>
+<use href="#c0" x="203" y="519.0"><title>2026-09-01 · 0</title></use>
+<use href="#c0" x="213" y="529.0"><title>2026-09-02 · 0</title></use>
+<use href="#c0" x="223" y="539.0"><title>2026-09-03 · 0</title></use>
+<use href="#c0" x="233" y="549.0"><title>2026-09-04 · 0</title></use>
+<use href="#c0" x="243" y="559.0"><title>2026-09-05 · 0</title></use>
+<use href="#c0" x="167" y="501.2"><title>2026-08-23 · 0</title></use>
+<use href="#c0" x="177" y="511.2"><title>2026-08-24 · 0</title></use>
+<use href="#c0" x="187" y="521.2"><title>2026-08-25 · 0</title></use>
+<use href="#c0" x="197" y="531.2"><title>2026-08-26 · 0</title></use>
+<use href="#c0" x="207" y="541.2"><title>2026-08-27 · 0</title></use>
+<use href="#c0" x="217" y="551.2"><title>2026-08-28 · 0</title></use>
+<use href="#c0" x="227" y="561.2"><title>2026-08-29 · 0</title></use>
+<use href="#c0" x="151" y="503.4"><title>2026-08-16 · 0</title></use>
+<use href="#c0" x="161" y="513.4"><title>2026-08-17 · 0</title></use>
+<use href="#c0" x="171" y="523.4"><title>2026-08-18 · 0</title></use>
+<use href="#c0" x="181" y="533.4"><title>2026-08-19 · 0</title></use>
+<use href="#c0" x="191" y="543.4"><title>2026-08-20 · 0</title></use>
+<use href="#c7" x="201" y="553.4"><title>2026-08-21 · 7</title></use>
+<use href="#c0" x="211" y="563.4"><title>2026-08-22 · 0</title></use>
+<use href="#c2" x="135" y="505.6"><title>2026-08-09 · 2</title></use>
+<use href="#c0" x="145" y="515.6"><title>2026-08-10 · 0</title></use>
+<use href="#c0" x="155" y="525.6"><title>2026-08-11 · 0</title></use>
+<use href="#c0" x="165" y="535.6"><title>2026-08-12 · 0</title></use>
+<use href="#c2" x="175" y="545.6"><title>2026-08-13 · 2</title></use>
+<use href="#c0" x="185" y="555.6"><title>2026-08-14 · 0</title></use>
+<use href="#c2" x="195" y="565.6"><title>2026-08-15 · 2</title></use>
+<use href="#c0" x="119" y="507.8"><title>2026-08-02 · 0</title></use>
+<use href="#c0" x="129" y="517.8"><title>2026-08-03 · 0</title></use>
+<use href="#c0" x="139" y="527.8"><title>2026-08-04 · 0</title></use>
+<use href="#c0" x="149" y="537.8"><title>2026-08-05 · 0</title></use>
+<use href="#c0" x="159" y="547.8"><title>2026-08-06 · 0</title></use>
+<use href="#c0" x="169" y="557.8"><title>2026-08-07 · 0</title></use>
+<use href="#c1" x="179" y="567.8"><title>2026-08-08 · 1</title></use>
+<use href="#c0" x="103" y="510.0"><title>2026-07-26 · 0</title></use>
+<use href="#c0" x="113" y="520.0"><title>2026-07-27 · 0</title></use>
+<use href="#c0" x="123" y="530.0"><title>2026-07-28 · 0</title></use>
+<use href="#c0" x="133" y="540.0"><title>2026-07-29 · 0</title></use>
+<use href="#c0" x="143" y="550.0"><title>2026-07-30 · 0</title></use>
+<use href="#c0" x="153" y="560.0"><title>2026-07-31 · 0</title></use>
+<use href="#c0" x="163" y="570.0"><title>2026-08-01 · 0</title></use>
+<use href="#c0" x="87" y="512.2"><title>2026-07-19 · 0</title></use>
+<use href="#c0" x="97" y="522.2"><title>2026-07-20 · 0</title></use>
+<use href="#c0" x="107" y="532.2"><title>2026-07-21 · 0</title></use>
+<use href="#c0" x="117" y="542.2"><title>2026-07-22 · 0</title></use>
+<use href="#c0" x="127" y="552.2"><title>2026-07-23 · 0</title></use>
+<use href="#c0" x="137" y="562.2"><title>2026-07-24 · 0</title></use>
+<use href="#c0" x="147" y="572.2"><title>2026-07-25 · 0</title></use>
+<use href="#c0" x="71" y="514.4"><title>2026-07-12 · 0</title></use>
+<use href="#c0" x="81" y="524.4"><title>2026-07-13 · 0</title></use>
+<use href="#c0" x="91" y="534.4"><title>2026-07-14 · 0</title></use>
+<use href="#c0" x="101" y="544.4"><title>2026-07-15 · 0</title></use>
+<use href="#c0" x="111" y="554.4"><title>2026-07-16 · 0</title></use>
+<use href="#c0" x="121" y="564.4"><title>2026-07-17 · 0</title></use>
+<use href="#c0" x="131" y="574.4"><title>2026-07-18 · 0</title></use>
+<use href="#c0" x="55" y="516.6"><title>2026-07-05 · 0</title></use>
+<use href="#c0" x="65" y="526.6"><title>2026-07-06 · 0</title></use>
+<use href="#c0" x="75" y="536.6"><title>2026-07-07 · 0</title></use>
+<use href="#c0" x="85" y="546.6"><title>2026-07-08 · 0</title></use>
+<use href="#c0" x="95" y="556.6"><title>2026-07-09 · 0</title></use>
+<use href="#c0" x="105" y="566.6"><title>2026-07-10 · 0</title></use>
+<use href="#c0" x="115" y="576.6"><title>2026-07-11 · 0</title></use>
+<use href="#c0" x="39" y="518.8"><title>2026-06-28 · 0</title></use>
+<use href="#c0" x="49" y="528.8"><title>2026-06-29 · 0</title></use>
+<use href="#c0" x="59" y="538.8"><title>2026-06-30 · 0</title></use>
+<use href="#c0" x="69" y="548.8"><title>2026-07-01 · 0</title></use>
+<use href="#c0" x="79" y="558.8"><title>2026-07-02 · 0</title></use>
+<use href="#c0" x="89" y="568.8"><title>2026-07-03 · 0</title></use>
+<use href="#c0" x="99" y="578.8"><title>2026-07-04 · 0</title></use>
+<use href="#c0" x="23" y="521.0"><title>2026-06-21 · 0</title></use>
+<use href="#c0" x="33" y="531.0"><title>2026-06-22 · 0</title></use>
+<use href="#c0" x="43" y="541.0"><title>2026-06-23 · 0</title></use>
+<use href="#c0" x="53" y="551.0"><title>2026-06-24 · 0</title></use>
+<use href="#c0" x="63" y="561.0"><title>2026-06-25 · 0</title></use>
+<use href="#c0" x="73" y="571.0"><title>2026-06-26 · 0</title></use>
+<use href="#c0" x="83" y="581.0"><title>2026-06-27 · 0</title></use>
+<path d="M467 545.4l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="474" y="570.4" fill="#eacbd1" font-size="18" text-anchor="middle">Dec</text>
+<path d="M403 554.2l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="410" y="579.2" fill="#eacbd1" font-size="18" text-anchor="middle">Nov</text>
+<path d="M323 565.2l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="330" y="590.2" fill="#eacbd1" font-size="18" text-anchor="middle">Oct</text>
+<path d="M259 574.0l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="266" y="599.0" fill="#eacbd1" font-size="18" text-anchor="middle">Sep</text>
+<path d="M179 585.0l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="186" y="610.0" fill="#eacbd1" font-size="18" text-anchor="middle">Aug</text>
+<path d="M115 593.8l5 5" stroke="#ff5a72" stroke-width="2"/>
+<text x="122" y="618.8" fill="#eacbd1" font-size="18" text-anchor="middle">Jul</text>
+<path d="M26 610H522" stroke="#59202e"/>
+<text x="28" y="645" font-size="18" font-weight="600" fill="#ffadb4">Peak day · 13 Dec · 19</text>
+<text x="323" y="645" fill="#edd1d6" font-size="17">Less</text>
+<rect x="371" y="632" width="15" height="15" rx="3" fill="#32232f"/>
+<rect x="391" y="632" width="15" height="15" rx="3" fill="#ad2540"/>
+<rect x="411" y="632" width="15" height="15" rx="3" fill="#ed2946"/>
+<rect x="431" y="632" width="15" height="15" rx="3" fill="#ff5965"/>
+<rect x="451" y="632" width="15" height="15" rx="3" fill="#ffb0a0"/>
+<text x="477" y="645" fill="#edd1d6" font-size="17">More</text>
+</g><rect x="1" y="1" width="546" height="666" rx="18" stroke="#702030" stroke-width="1.6" fill="none"/></svg>
