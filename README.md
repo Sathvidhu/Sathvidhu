@@ -27,6 +27,11 @@
 
 ## <img src="./assets/sections/activity.svg" width="52" align="absmiddle" alt=""> Contribution activity
 
+<p align="center">
+<img src="./assets/stats.svg" width="414" alt="GitHub statistics for the last 365 days, public repositories and stars">
+<img src="./assets/streak.svg" width="414" alt="Current and longest contribution streaks, with the last seven days’ contribution total">
+</p>
+
 ![Daily contributions over the last 30 complete days](./assets/activity.svg)
 
 ## <img src="./assets/sections/releases.svg" width="52" align="absmiddle" alt=""> Latest releases

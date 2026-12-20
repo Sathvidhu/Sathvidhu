@@ -45,12 +45,92 @@ class Calendar(HTMLParser):
             self.target = None
 
 
-def chart(today):
-    calendar = Calendar()
-    calendar.feed(get(f"https://github.com/users/{OWNER}/contributions"))
+def history(today, joined):
+    counts = {}
+    for year in range(joined.year, today.year + 1):
+        calendar = Calendar()
+        calendar.feed(get(f"https://github.com/users/{OWNER}/contributions"
+                          f"?from={year}-01-01&to={year}-12-31"))
+        for key, element in calendar.days.items():
+            day = datetime.strptime(key, "%Y-%m-%d").date()
+            if joined <= day <= today and day.year == year:
+                counts[day] = calendar.counts[element]
+    # Never publish an incomplete calendar as an apparent break in a streak.
+    if len(counts) != (today - joined).days + 1:
+        raise ValueError("Incomplete public contribution calendar")
+    return counts
+
+
+def streaks(values):
+    """Oldest first, including today's partial count."""
+    run = best = 0
+    for n in values[:-1]:
+        run = run + 1 if n else 0
+        best = max(best, run)
+    if values[-1]:
+        run += 1
+    return run, max(best, run)
+
+
+def card(title, icon, number, subtitle, metrics, description):
+    svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="414" height="234" viewBox="0 0 414 234" font-family="Segoe UI,Arial,sans-serif">
+<title>{description}</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0c0b10"/><stop offset=".55" stop-color="#170c12"/><stop offset="1" stop-color="#380c18"/></linearGradient>
+<linearGradient id="red" x2=".3" y2="1"><stop stop-color="#ff7278"/><stop offset="1" stop-color="#e81137"/></linearGradient>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="2" cy="2" r="1.4" fill="#0b0409" opacity=".48"/></pattern>
+<clipPath id="box"><rect x="3" y="4" width="408" height="226" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#box)">
+<rect width="414" height="234" fill="url(#bg)"/>
+<path d="M410 0H304L198 160H410Z" fill="url(#dots)"/>
+<g transform="translate(412 4) scale(-1 1)" fill="none" stroke="#e2485c" stroke-width="1.1" opacity=".38">
+<path d="M0 0L216 31M0 0L196 84M0 0L158 158M0 0L60 160M0 0L12 160M56 0Q55 4 51 7Q50 16 46 20Q37 23 33 33Q19 32 16 43Q8 39 4 47M115 0Q110 10 104 15Q97 32 88 38Q75 41 66 66Q40 63 34 91Q12 88 7 100M186 0Q179 20 167 24Q158 47 143 61Q124 69 105 105Q66 101 55 147Q31 142 12 157"/>
+</g>
+<path d="M26 27h5v18h-5zm8 0h2v18h-2z" fill="#ff4254" transform="skewX(-14) translate(9)"/>
+<text x="47" y="43" font-size="20" fill="#fff3f3" font-weight="700">{title}</text>
+<g transform="translate(325 87)">{icon}</g>
+<text x="24" y="109" font-size="54" font-weight="700" letter-spacing="-2" fill="#fff">{number}</text>
+<text x="26" y="138" font-size="15" fill="#ff9ba4">{subtitle}</text>
+<path d="M3 158H411V230H3Z" fill="#100d12"/>
+<path d="M3 158H411M139 174v40M275 174v40" stroke="#51212e"/>
+</g>
+<rect x="3" y="4" width="408" height="226" rx="16" fill="none" stroke="#782336" stroke-width="1.4"/>"""]
+    for x, (value, label) in zip((71, 207, 343), metrics):
+        svg.append(f'<text x="{x}" y="191" text-anchor="middle" font-size="21" font-weight="700" fill="#ff6473">{value}</text>')
+        svg.append(f'<text x="{x}" y="213" text-anchor="middle" font-size="14" fill="#e4d7dc">{label}</text>')
+    return "\n".join(svg) + "\n</svg>\n"
+
+
+def profile_cards(today, counts, projects):
+    bars = """<g fill="url(#red)" stroke="#200818" stroke-width="3" transform="rotate(-8)">
+<rect x="-40" y="4" width="21" height="34" rx="5"/>
+<rect x="-11" y="-14" width="21" height="52" rx="5"/>
+<rect x="18" y="-36" width="21" height="74" rx="5"/>
+</g><path d="M-46-12L-20-34H-9M-20-43L-9-34L-20-23" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>"""
+    flame = """<path d="M-4-53C11-20-25-21-22 3Q-34-5-30-20C-56 11-32 44 0 44C37 44 55 7 28-26Q31-7 18-4Q29-31-4-53Z" fill="url(#red)" stroke="#190911" stroke-width="3"/>
+<path d="M0 38C-30 28-4 9 0-7Q17 4 11 16Q18 15 19 9Q25 31 0 38" fill="#ffe5d6"/>"""
+    ordered = [counts[d] for d in sorted(counts)]
+    current, best = streaks(ordered)
+    year = ordered[-365:]
+    total = sum(year)
+    active = sum(n > 0 for n in year)
+    stars = sum(p["stargazers_count"] for p in projects if not p["fork"])
+    stats = card("GitHub statistics", bars, f"{total:,}", "Contributions in the last 365 days",
+                 [(active, "Active days"), (len(projects), "Public repos"), (stars, "Stars earned")],
+                 f"{total} contributions on {active} days in the past 365 days. Public repositories: {len(projects)}. Stars: {stars}.")
+    def days(n):
+        return f"{n} day" if n == 1 else f"{n} days"
+    streak = card("Contribution streak", flame, days(current), "Current streak",
+                  [(days(best), "Longest streak"), (sum(ordered[-7:]), "7-day total"),
+                   (today.strftime("%d %b"), "Updated")],
+                  f"Current streak {days(current)}, longest streak {days(best)} as of {today}")
+    return stats, streak
+
+
+def chart(today, counts):
     dates = [today - timedelta(days=i) for i in range(30, 0, -1)]
-    # Fail closed if GitHub changes its markup or omits a date.
-    values = [calendar.counts[calendar.days[d.isoformat()]] for d in dates]
+    values = [counts[d] for d in dates]
     ceiling = max(4, (max(values) + 3) // 4 * 4)
     points = [(64 + i * 30, 216 - 132 * v / ceiling) for i, v in enumerate(values)]
     line = " ".join(f"{x},{y:.1f}" for x, y in points)
@@ -104,10 +184,9 @@ def release_card(label, published):
 """
 
 
-def releases():
+def releases(projects):
     labels = {"Sathvidhu-Mark-Me-Releases": "Mark Me", "Livora-Downloads": "Livora",
               "invoice-app": "Invoice App", "todo-app": "Task Manager", "Mini-Project": "Smart Study Planner"}
-    projects = json.loads(get(f"https://api.github.com/users/{OWNER}/repos?type=owner&per_page=100"))
     rows = []
     for repo in projects:
         name = repo["name"]
@@ -145,7 +224,20 @@ if __name__ == "__main__":
     start, end = "<!-- releases:start -->", "<!-- releases:end -->"
     before, block = readme.read_text(encoding="utf-8").split(start)
     _, after = block.split(end)
-    graph = chart(datetime.now(timezone.utc).date())
-    content = before + start + "\n" + releases() + "\n" + end + after
+    today = datetime.now(timezone.utc).date()
+    user = json.loads(get(f"https://api.github.com/users/{OWNER}"))
+    joined = datetime.fromisoformat(user["created_at"].replace("Z", "+00:00")).date()
+    projects = []
+    for page in range(1, 1 + (user["public_repos"] + 99) // 100):
+        batch = json.loads(get(f"https://api.github.com/users/{OWNER}/repos?type=owner&per_page=100&page={page}"))
+        projects.extend(p for p in batch if not p["private"])
+    if len({p["name"] for p in projects}) != user["public_repos"]:
+        raise ValueError("Incomplete public repository list")
+    counts = history(today, joined)
+    stats, streak = profile_cards(today, counts, projects)
+    graph = chart(today, counts)
+    content = before + start + "\n" + releases(projects) + "\n" + end + after
     Path("assets/activity.svg").write_text(graph, encoding="utf-8", newline="\n")
+    Path("assets/stats.svg").write_text(stats, encoding="utf-8", newline="\n")
+    Path("assets/streak.svg").write_text(streak, encoding="utf-8", newline="\n")
     readme.write_text(content, encoding="utf-8", newline="\n")

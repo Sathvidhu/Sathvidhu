@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="234" viewBox="0 0 414 234" font-family="Segoe UI,Arial,sans-serif">
+<title>Current streak 1 day, longest streak 8 days as of 2026-12-20</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0c0b10"/><stop offset=".55" stop-color="#170c12"/><stop offset="1" stop-color="#380c18"/></linearGradient>
+<linearGradient id="red" x2=".3" y2="1"><stop stop-color="#ff7278"/><stop offset="1" stop-color="#e81137"/></linearGradient>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="2" cy="2" r="1.4" fill="#0b0409" opacity=".48"/></pattern>
+<clipPath id="box"><rect x="3" y="4" width="408" height="226" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#box)">
+<rect width="414" height="234" fill="url(#bg)"/>
+<path d="M410 0H304L198 160H410Z" fill="url(#dots)"/>
+<g transform="translate(412 4) scale(-1 1)" fill="none" stroke="#e2485c" stroke-width="1.1" opacity=".38">
+<path d="M0 0L216 31M0 0L196 84M0 0L158 158M0 0L60 160M0 0L12 160M56 0Q55 4 51 7Q50 16 46 20Q37 23 33 33Q19 32 16 43Q8 39 4 47M115 0Q110 10 104 15Q97 32 88 38Q75 41 66 66Q40 63 34 91Q12 88 7 100M186 0Q179 20 167 24Q158 47 143 61Q124 69 105 105Q66 101 55 147Q31 142 12 157"/>
+</g>
+<path d="M26 27h5v18h-5zm8 0h2v18h-2z" fill="#ff4254" transform="skewX(-14) translate(9)"/>
+<text x="47" y="43" font-size="20" fill="#fff3f3" font-weight="700">Contribution streak</text>
+<g transform="translate(325 87)"><path d="M-4-53C11-20-25-21-22 3Q-34-5-30-20C-56 11-32 44 0 44C37 44 55 7 28-26Q31-7 18-4Q29-31-4-53Z" fill="url(#red)" stroke="#190911" stroke-width="3"/>
+<path d="M0 38C-30 28-4 9 0-7Q17 4 11 16Q18 15 19 9Q25 31 0 38" fill="#ffe5d6"/></g>
+<text x="24" y="109" font-size="54" font-weight="700" letter-spacing="-2" fill="#fff">1 day</text>
+<text x="26" y="138" font-size="15" fill="#ff9ba4">Current streak</text>
+<path d="M3 158H411V230H3Z" fill="#100d12"/>
+<path d="M3 158H411M139 174v40M275 174v40" stroke="#51212e"/>
+</g>
+<rect x="3" y="4" width="408" height="226" rx="16" fill="none" stroke="#782336" stroke-width="1.4"/>
+<text x="71" y="191" text-anchor="middle" font-size="21" font-weight="700" fill="#ff6473">8 days</text>
+<text x="71" y="213" text-anchor="middle" font-size="14" fill="#e4d7dc">Longest streak</text>
+<text x="207" y="191" text-anchor="middle" font-size="21" font-weight="700" fill="#ff6473">26</text>
+<text x="207" y="213" text-anchor="middle" font-size="14" fill="#e4d7dc">7-day total</text>
+<text x="343" y="191" text-anchor="middle" font-size="21" font-weight="700" fill="#ff6473">20 Dec</text>
+<text x="343" y="213" text-anchor="middle" font-size="14" fill="#e4d7dc">Updated</text>
+</svg>
