@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-labelledby="title">
-<title id="title">Sathvidhu A. J. · Android and web developer</title>
+<title id="title">Sathvidhu A. J. · Frontend developer</title>
 <defs>
 <radialGradient id="sky" cx="79%" cy="79%" r="62%" gradientTransform="translate(0 -1.58) scale(1 3)"><stop stop-color="#ffb084"/><stop offset=".18" stop-color="#ec7c95"/><stop offset=".36" stop-color="#855fd2"/><stop offset=".67" stop-color="#333477"/><stop offset="1" stop-color="#10152f"/></radialGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fffbd9"/><stop offset="1" stop-color="#ffbf88"/></linearGradient>
@@ -20,7 +20,7 @@
 <g fill="#0a1025"><path d="M0 252Q650 266 888 330Q1060 316 1200 255V332H0Z"/><use href="#pine" transform="translate(1192 59) scale(2.6)"/><use href="#pine" transform="translate(1145 128) scale(2)"/><use href="#pine" transform="translate(1080 199) scale(1.3)"/><use href="#pine" transform="translate(1107 173) scale(1.55)"/><use href="#pine" transform="translate(1039 248) scale(0.75)"/><use href="#pine" transform="translate(685 204) scale(1.17)"/><use href="#pine" transform="translate(725 234) scale(0.92)"/><use href="#pine" transform="translate(645 222) scale(1.13)"/><use href="#pine" transform="translate(602 175) scale(1.56)"/></g>
 <rect width="784" height="332" fill="url(#shade)"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif">
-<text x="64" y="107" font-size="19" font-weight="600" letter-spacing="4" fill="#c1b6ff">ANDROID &amp; WEB</text>
+<text x="64" y="107" font-size="23" font-weight="600" letter-spacing="4" fill="#c1b6ff">BCA STUDENT</text>
 <text x="60" y="193" font-size="76" font-weight="700" letter-spacing="-3" fill="#fff">Sathvidhu A. J.</text>
-<text x="65" y="247" font-size="28" fill="#dddff7">Developer  ·  BCA student</text>
+<text x="65" y="249" font-size="36" fill="#dddff7">Frontend developer</text>
 </g></g></svg>
