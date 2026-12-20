@@ -34,6 +34,11 @@
 
 ![Daily contributions over the last 30 complete days](./assets/activity.svg)
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/snake-still.svg">
+  <img src="./assets/snake.svg" width="980" alt="A snake collecting active days across my GitHub contribution calendar">
+</picture>
+
 ## <img src="./assets/sections/releases.svg" width="52" align="absmiddle" alt=""> Latest releases
 
 <!-- releases:start -->

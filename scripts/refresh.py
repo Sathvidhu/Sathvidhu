@@ -220,6 +220,8 @@ def releases(projects):
 
 
 if __name__ == "__main__":
+    from snake import render
+
     readme = Path("README.md")
     start, end = "<!-- releases:start -->", "<!-- releases:end -->"
     before, block = readme.read_text(encoding="utf-8").split(start)
@@ -236,8 +238,12 @@ if __name__ == "__main__":
     counts = history(today, joined)
     stats, streak = profile_cards(today, counts, projects)
     graph = chart(today, counts)
+    snake = render(today, counts)
+    still = render(today, counts, still=True)
     content = before + start + "\n" + releases(projects) + "\n" + end + after
     Path("assets/activity.svg").write_text(graph, encoding="utf-8", newline="\n")
     Path("assets/stats.svg").write_text(stats, encoding="utf-8", newline="\n")
     Path("assets/streak.svg").write_text(streak, encoding="utf-8", newline="\n")
+    Path("assets/snake.svg").write_text(snake, encoding="utf-8", newline="\n")
+    Path("assets/snake-still.svg").write_text(still, encoding="utf-8", newline="\n")
     readme.write_text(content, encoding="utf-8", newline="\n")
