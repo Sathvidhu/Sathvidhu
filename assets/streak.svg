@@ -24,7 +24,7 @@
 <rect x="3" y="4" width="408" height="226" rx="16" fill="none" stroke="#782336" stroke-width="1.4"/>
 <text x="71" y="191" text-anchor="middle" font-size="21" font-weight="700" fill="#ff6473">8 days</text>
 <text x="71" y="213" text-anchor="middle" font-size="14" fill="#e4d7dc">Longest streak</text>
-<text x="207" y="191" text-anchor="middle" font-size="21" font-weight="700" fill="#ff6473">27</text>
+<text x="207" y="191" text-anchor="middle" font-size="21" font-weight="700" fill="#ff6473">28</text>
 <text x="207" y="213" text-anchor="middle" font-size="14" fill="#e4d7dc">7-day total</text>
 <text x="343" y="191" text-anchor="middle" font-size="21" font-weight="700" fill="#ff6473">20 Dec</text>
 <text x="343" y="213" text-anchor="middle" font-size="14" fill="#e4d7dc">Updated</text>
