@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="270" viewBox="0 0 360 270" font-family="Segoe UI,Arial,sans-serif">
+<title>I’m Sathvidhu, a BCA student and frontend developer. I build web apps that help students plan a semester and small businesses track unpaid invoices. I use HTML, CSS and JavaScript with PHP and MySQL.</title>
+<defs>
+<linearGradient id="surface" x2="1" y2=".15"><stop stop-color="#100d12"/><stop offset=".58" stop-color="#170b11"/><stop offset="1" stop-color="#570a19"/></linearGradient>
+<linearGradient id="case" x2=".2" y2="1"><stop stop-color="#ff6671"/><stop offset="1" stop-color="#b90b26"/></linearGradient>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3" cy="3" r="1.5" fill="#05030c" opacity=".35"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="358" height="268" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="100%" height="100%" fill="url(#surface)"/>
+<g transform="translate(360 0) scale(.48)">
+<path d="M0 0H-124L-360 218H0Z" fill="url(#dots)"/>
+<path d="M0 0L-381 51M0 0L-345 164M0 0L-210 225M0 0L-75 225M0 0L-18 226M-67 0Q-65 7-61 8Q-58 21-53 25Q-41 29-36 39Q-21 38-17 51Q-10 47-4 54M-148 0Q-142 15-134 18Q-137 43-113 54Q-93 58-84 90Q-51 81-38 114Q-21 103-9 119M-237 0Q-228 26-213 29Q-222 68-189 90Q-152 91-137 147Q-80 133-63 189Q-42 167-15 190" fill="none" stroke="#fe6374" stroke-width="1.5" opacity=".33"/>
+</g>
+<path d="M24 24h48" stroke="#ff364b" stroke-width="5"/>
+<text x="23" y="59" font-weight="700" font-size="19" fill="#fff5f3">I’m Sathvidhu, a BCA student</text>
+<text x="23" y="83" font-weight="700" font-size="19" fill="#fff5f3">and frontend developer.</text>
+<text x="23" y="121" font-weight="400" font-size="17" fill="#e8dfe2">I build web apps that help students</text>
+<text x="23" y="145" font-weight="400" font-size="17" fill="#e8dfe2">plan a semester and small businesses</text>
+<text x="23" y="169" font-weight="400" font-size="17" fill="#e8dfe2">track unpaid invoices.</text>
+<text x="23" y="207" font-weight="400" font-size="17" fill="#e8dfe2">I use HTML, CSS and JavaScript</text>
+<text x="23" y="231" font-weight="400" font-size="17" fill="#e8dfe2">with PHP and MySQL.</text>
+</g>
+<rect x="1" y="1" width="358" height="268" rx="18" stroke="#722030" stroke-width="1.6" fill="none"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="34" viewBox="0 0 60 34">
+<defs>
+<linearGradient id="red" x2=".5" y2="1"><stop stop-color="#ff4658"/><stop offset="1" stop-color="#a40721"/></linearGradient>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#16030d" opacity=".26"/></pattern>
+<path id="tag" d="M7 1H48L36 33H7Q1 33 1 27V7Q1 1 7 1Z"/>
+</defs>
+<use href="#tag" fill="url(#red)"/>
+<use href="#tag" fill="url(#dots)"/>
+<path fill="#ff364b" d="M51 1h5L44 33h-5Z"/>
+<path fill="#691627" d="M58 1h2L48 33h-2Z"/>
+<g transform="translate(10 5) scale(.92)" stroke="white" fill="none" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="8" r="4"/><path d="M5 22v-2q0-5 8-5t8 5v2"/></g>
+</svg>

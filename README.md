@@ -6,11 +6,18 @@
 <a href="mailto:sathvidhu@gmail.com"><img src="./assets/contact/email.svg" width="276" alt="Email"></a>
 </p>
 
-I build web interfaces for everyday tasks, from planning a semester to tracking overdue invoices. My projects pair HTML, CSS and JavaScript with PHP and MySQL.
+## <img src="./assets/sections/about.svg" width="52" align="absmiddle" alt=""> About me
+
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/sections/intro-mobile.svg">
+  <img src="./assets/sections/intro.svg" width="980" alt="I’m Sathvidhu, a BCA student and frontend developer. I build web apps that help students plan a semester and small businesses track unpaid invoices. I use HTML, CSS and JavaScript with PHP and MySQL.">
+</picture>
+
+## <img src="./assets/sections/stack.svg" width="52" align="absmiddle" alt=""> Tech stack
 
 ![My toolkit includes HTML, CSS, JavaScript, PHP, MySQL, Python and Git](./assets/stack.svg)
 
-## Selected web projects
+## <img src="./assets/sections/projects.svg" width="52" align="absmiddle" alt=""> Selected web projects
 
 <p align="center">
 <a href="https://github.com/Sathvidhu/Mini-Project"><img src="./assets/projects/planner.svg" width="276" alt="Smart Study Planner — Organize course materials and plan study sessions by subject. PHP / MySQL"></a>
@@ -18,11 +25,11 @@ I build web interfaces for everyday tasks, from planning a semester to tracking 
 <a href="https://github.com/Sathvidhu/todo-app"><img src="./assets/projects/tasks.svg" width="276" alt="Task Manager — Set priorities, edit tasks inline and filter by due date. JavaScript / PHP / MySQL"></a>
 </p>
 
-## Contribution activity
+## <img src="./assets/sections/activity.svg" width="52" align="absmiddle" alt=""> Contribution activity
 
 ![Daily contributions over the last 30 complete days](./assets/activity.svg)
 
-## Latest releases
+## <img src="./assets/sections/releases.svg" width="52" align="absmiddle" alt=""> Latest releases
 
 <!-- releases:start -->
 <p align="center">
