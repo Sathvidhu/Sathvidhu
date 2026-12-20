@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="94" viewBox="0 0 414 94" font-family="Segoe UI,Arial,sans-serif">
+<title>Invoice App · 26 May 2026</title>
+<defs>
+<linearGradient id="panel"><stop stop-color="#360c18"/><stop offset=".45" stop-color="#140e14"/><stop offset="1" stop-color="#0d0c11"/></linearGradient>
+</defs>
+<rect x="3" y="4" width="408" height="86" rx="15" fill="url(#panel)" stroke="#692331"/>
+<g transform="translate(20 23)">
+<rect width="48" height="48" rx="13" fill="#49101f" stroke="#93263c"/>
+<path d="M11 13L12 26L26 40L40 26L26 12Z" stroke="#ff5869" stroke-width="2.8" stroke-linejoin="round" fill="none"/>
+<circle cx="19" cy="20" r="3" fill="#ffd7d6"/>
+</g>
+<text x="86" y="42" fill="#fff7f5" font-size="20" font-weight="700">Invoice App</text>
+<text x="86" y="66" fill="#ff9ba2" font-size="15">26 May 2026</text>
+<path d="M371 55l16-16m-15 0h15v15" fill="none" stroke="#ff6172" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

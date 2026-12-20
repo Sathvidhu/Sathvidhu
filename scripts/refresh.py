@@ -1,4 +1,5 @@
 """Rebuild public profile assets. No project credentials or writes."""
+from html import escape
 import json
 import os
 import re
@@ -83,6 +84,26 @@ def chart(today):
     return "\n".join(svg) + "\n</svg>\n"
 
 
+def release_card(label, published):
+    name = escape(label if len(label) <= 24 else label[:23] + "…")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="414" height="94" viewBox="0 0 414 94" font-family="Segoe UI,Arial,sans-serif">
+<title>{escape(label)} · {published:%d %b %Y}</title>
+<defs>
+<linearGradient id="panel"><stop stop-color="#360c18"/><stop offset=".45" stop-color="#140e14"/><stop offset="1" stop-color="#0d0c11"/></linearGradient>
+</defs>
+<rect x="3" y="4" width="408" height="86" rx="15" fill="url(#panel)" stroke="#692331"/>
+<g transform="translate(20 23)">
+<rect width="48" height="48" rx="13" fill="#49101f" stroke="#93263c"/>
+<path d="M11 13L12 26L26 40L40 26L26 12Z" stroke="#ff5869" stroke-width="2.8" stroke-linejoin="round" fill="none"/>
+<circle cx="19" cy="20" r="3" fill="#ffd7d6"/>
+</g>
+<text x="86" y="42" fill="#fff7f5" font-size="{16 if len(label) > 19 else 20}" font-weight="700">{name}</text>
+<text x="86" y="66" fill="#ff9ba2" font-size="15">{published:%d %b %Y}</text>
+<path d="M371 55l16-16m-15 0h15v15" fill="none" stroke="#ff6172" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+"""
+
+
 def releases():
     labels = {"Sathvidhu-Mark-Me-Releases": "Mark Me", "Livora-Downloads": "Livora",
               "invoice-app": "Invoice App", "todo-app": "Task Manager", "Mini-Project": "Smart Study Planner"}
@@ -100,10 +121,23 @@ def releases():
             continue
         published = datetime.fromisoformat(release["published_at"].replace("Z", "+00:00"))
         label = labels.get(name, name.replace("-", " ").replace("_", " "))
-        rows.append((published, f"**[{label}](https://github.com/{OWNER}/{name}/releases/latest)**　 ·　 {published:%d %b %Y}"))
+        rows.append((published, name, label))
     if not rows:
         raise ValueError("No releases returned. Preserving previous list.")
-    return "\n\n".join(row for _, row in sorted(rows, reverse=True)[:4])
+    folder = Path("assets/releases")
+    folder.mkdir(parents=True, exist_ok=True)
+    cards = ['<p align="center">']
+    for published, name, label in sorted(rows, reverse=True)[:4]:
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
+            raise ValueError("Unexpected repository name")
+        path = folder / f"{name}.svg"
+        path.write_text(release_card(label, published), encoding="utf-8", newline="\n")
+        cards.append(
+            f'<a href="https://github.com/{OWNER}/{name}/releases/latest">'
+            f'<img src="./{path.as_posix()}" width="414" alt="{escape(label)} · {published:%d %b %Y}"></a>'
+        )
+    return "\n".join(cards + ["</p>"])
+
 
 
 if __name__ == "__main__":
