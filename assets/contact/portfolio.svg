@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="66" viewBox="0 0 276 66">
+<title>Portfolio</title>
+<defs>
+<linearGradient id="panel" x2="1" y2=".2"><stop stop-color="#440c18"/><stop offset=".4" stop-color="#1f0c13"/><stop offset="1" stop-color="#100d11"/></linearGradient>
+<linearGradient id="red" x2=".3" y2="1"><stop stop-color="#ff4b53"/><stop offset="1" stop-color="#9c001e"/></linearGradient>
+<clipPath id="edge"><rect x="3" y="4" width="270" height="58" rx="13"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="276" height="66" fill="url(#panel)"/>
+<path d="M0 0H86L58 66H0Z" fill="url(#red)"/>
+<path d="M91 3L65 63" stroke="#ff4558" stroke-width="2"/>
+<path d="M273 4L175 19M273 4L198 62M273 4L244 62M273 4L269 62M248 4Q249 8 252 8Q251 14 258 16Q260 15 264 22Q268 20 272 24M222 4Q224 8 228 11Q232 27 239 30Q249 31 254 42Q262 38 270 44M194 4Q193 12 201 15Q203 38 218 47Q235 47 244 62" fill="none" stroke="#ff5669" opacity=".22"/>
+</g>
+<rect x="3" y="4" width="270" height="58" rx="13" stroke="#922638" stroke-width="1.4" fill="none"/>
+<g transform="translate(39 33)"><g fill="none" stroke="#fff8f6" stroke-width="1.9"><circle cx="0" cy="0" r="11"/><ellipse rx="5" ry="11"/><path d="M-11 0h22M-9-6q9 3 18 0M-9 6q9-3 18 0"/></g></g>
+<text x="101" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="650" fill="#fff7f6">Portfolio</text>
+<path d="M230 40l14-14m-13 0h13v13" stroke="#ff6878" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" fill="none"/>
+</svg>

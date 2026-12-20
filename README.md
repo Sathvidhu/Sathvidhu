@@ -1,6 +1,10 @@
 ![Sathvidhu A. J. — Frontend developer and BCA student](./assets/horizon.svg)
 
-[Portfolio](https://aj-sath.netlify.app/)　 ·　 [LinkedIn](https://www.linkedin.com/in/sathvidhu-a-j-3b9055402/)　 ·　 [Email](mailto:sathvidhu@gmail.com)
+<p align="center">
+<a href="https://aj-sath.netlify.app/"><img src="./assets/contact/portfolio.svg" width="276" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/sathvidhu-a-j-3b9055402/"><img src="./assets/contact/linkedin.svg" width="276" alt="LinkedIn"></a>
+<a href="mailto:sathvidhu@gmail.com"><img src="./assets/contact/email.svg" width="276" alt="Email"></a>
+</p>
 
 I build web interfaces for everyday tasks, from planning a semester to tracking overdue invoices. My projects pair HTML, CSS and JavaScript with PHP and MySQL.
 
