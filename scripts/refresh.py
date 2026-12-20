@@ -55,21 +55,10 @@ def history(today, joined):
             day = datetime.strptime(key, "%Y-%m-%d").date()
             if joined <= day <= today and day.year == year:
                 counts[day] = calendar.counts[element]
-    # Never publish an incomplete calendar as an apparent break in a streak.
+    # Never publish an incomplete calendar as zero activity.
     if len(counts) != (today - joined).days + 1:
         raise ValueError("Incomplete public contribution calendar")
     return counts
-
-
-def streaks(values):
-    """Oldest first, including today's partial count."""
-    run = best = 0
-    for n in values[:-1]:
-        run = run + 1 if n else 0
-        best = max(best, run)
-    if values[-1]:
-        run += 1
-    return run, max(best, run)
 
 
 def card(title, icon, number, subtitle, metrics, description):
@@ -102,16 +91,13 @@ def card(title, icon, number, subtitle, metrics, description):
     return "\n".join(svg) + "\n</svg>\n"
 
 
-def profile_cards(today, counts, projects):
+def profile_stats(counts, projects):
     bars = """<g fill="url(#red)" stroke="#200818" stroke-width="3" transform="rotate(-8)">
 <rect x="-40" y="4" width="21" height="34" rx="5"/>
 <rect x="-11" y="-14" width="21" height="52" rx="5"/>
 <rect x="18" y="-36" width="21" height="74" rx="5"/>
 </g><path d="M-46-12L-20-34H-9M-20-43L-9-34L-20-23" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>"""
-    flame = """<path d="M-4-53C11-20-25-21-22 3Q-34-5-30-20C-56 11-32 44 0 44C37 44 55 7 28-26Q31-7 18-4Q29-31-4-53Z" fill="url(#red)" stroke="#190911" stroke-width="3"/>
-<path d="M0 38C-30 28-4 9 0-7Q17 4 11 16Q18 15 19 9Q25 31 0 38" fill="#ffe5d6"/>"""
     ordered = [counts[d] for d in sorted(counts)]
-    current, best = streaks(ordered)
     year = ordered[-365:]
     total = sum(year)
     active = sum(n > 0 for n in year)
@@ -119,49 +105,7 @@ def profile_cards(today, counts, projects):
     stats = card("GitHub statistics", bars, f"{total:,}", "Contributions in the last 365 days",
                  [(active, "Active days"), (len(projects), "Public repos"), (stars, "Stars earned")],
                  f"{total} contributions on {active} days in the past 365 days. Public repositories: {len(projects)}. Stars: {stars}.")
-    def days(n):
-        return f"{n} day" if n == 1 else f"{n} days"
-    streak = card("Contribution streak", flame, days(current), "Current streak",
-                  [(days(best), "Longest streak"), (sum(ordered[-7:]), "7-day total"),
-                   (today.strftime("%d %b"), "Updated")],
-                  f"Current streak {days(current)}, longest streak {days(best)} as of {today}")
-    return stats, streak
-
-
-def chart(today, counts):
-    dates = [today - timedelta(days=i) for i in range(30, 0, -1)]
-    values = [counts[d] for d in dates]
-    ceiling = max(4, (max(values) + 3) // 4 * 4)
-    points = [(64 + i * 30, 216 - 132 * v / ceiling) for i, v in enumerate(values)]
-    line = " ".join(f"{x},{y:.1f}" for x, y in points)
-    total = sum(values)
-    svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="980" height="276" viewBox="0 0 980 276" font-family="Segoe UI,Arial,sans-serif">
-<title>{total} contributions from {dates[0]} through {dates[-1]}</title>
-<defs>
-<linearGradient id="line"><stop stop-color="#ff344c"/><stop offset=".55" stop-color="#ff7b77"/><stop offset="1" stop-color="#ff374d"/></linearGradient>
-<linearGradient id="area" x2="0" y2="1"><stop stop-color="#f21636" stop-opacity=".55"/><stop offset="1" stop-color="#f21636" stop-opacity=".04"/></linearGradient>
-<linearGradient id="panel" x2=".93" y2=".38"><stop stop-color="#340d16"/><stop offset=".4" stop-color="#100d12"/><stop offset="1" stop-color="#0a0b10"/></linearGradient>
-<clipPath id="card"><rect width="980" height="276" rx="18"/></clipPath>
-<path id="web" stroke="#ff5361" stroke-width="1.3" fill="none" opacity=".32" d="M0 0L171 29M0 0L117 58M0 0L73 92M0 0L28 140M0 0L5 176M3 26Q5 22 10 23Q12 16 19 16Q20 10 28 9Q28 4 31 0M1 56Q7 50 11 55Q13 40 30 38Q33 27 50 25Q53 12 64 11Q66 4 72 0M2 87Q10 77 17 85Q23 64 47 59Q58 42 81 40Q85 20 107 18Q107 8 119 0M3 129Q12 112 25 125Q32 93 66 83Q80 57 116 57Q126 32 163 28Q162 9 176 0"/>
-</defs>
-<g clip-path="url(#card)">
-<rect width="980" height="276" fill="url(#panel)"/>
-<use href="#web" transform="translate(980 0) scale(-.72 .72)"/>
-<path d="M34 37h29" stroke="#ff3546" stroke-width="6"/>
-<text x="78" y="46" fill="#fff6f2" font-size="28" font-weight="700">{total} contributions</text>
-<text x="852" y="46" text-anchor="end" fill="#ffa1a5" font-size="22" font-weight="600">{sum(v > 0 for v in values)} active days out of 30</text>
-</g>
-<rect x="1" y="1" width="978" height="274" rx="18" stroke="#60232c" fill="none" stroke-width="1.5"/>"""]
-    for i in range(5):
-        y = 216 - i * 33
-        svg.append(f'<path d="M64 {y}h870" stroke="#39212a"/><text x="47" y="{y+6}" fill="#d2c3c8" font-size="17" text-anchor="end">{ceiling*i//4}</text>')
-    svg.append(f'<polygon points="64,216 {line} 934,216" fill="url(#area)"/>')
-    svg.append(f'<polyline points="{line}" fill="none" stroke="url(#line)" stroke-width="4.5" stroke-linejoin="round"/>')
-    for i, (x, y) in enumerate(points):
-        svg.append(f'<circle cx="{x}" cy="{y:.1f}" r="4" stroke="#bb1230" stroke-width="1.6" fill="#fff6f2"><title>{dates[i]} · {values[i]}</title></circle>')
-        if i in (0, 6, 12, 18, 24, 29):
-            svg.append(f'<text x="{x}" y="252" text-anchor="middle" fill="#d2c3c8" font-size="19">{dates[i]:%b %d}</text>')
-    return "\n".join(svg) + "\n</svg>\n"
+    return stats
 
 
 def release_card(label, published):
@@ -221,7 +165,6 @@ def releases(projects):
 
 if __name__ == "__main__":
     from snake import render
-    from calendar_3d import render_calendar
 
     readme = Path("README.md")
     start, end = "<!-- releases:start -->", "<!-- releases:end -->"
@@ -237,18 +180,11 @@ if __name__ == "__main__":
     if len({p["name"] for p in projects}) != user["public_repos"]:
         raise ValueError("Incomplete public repository list")
     counts = history(today, joined)
-    stats, streak = profile_cards(today, counts, projects)
-    graph = chart(today, counts)
-    desktop_grid = render_calendar(today, counts)
-    mobile_grid = render_calendar(today, counts, mobile=True)
+    stats = profile_stats(counts, projects)
     snake = render(today, counts)
     still = render(today, counts, still=True)
     content = before + start + "\n" + releases(projects) + "\n" + end + after
-    Path("assets/activity.svg").write_text(graph, encoding="utf-8", newline="\n")
     Path("assets/stats.svg").write_text(stats, encoding="utf-8", newline="\n")
-    Path("assets/streak.svg").write_text(streak, encoding="utf-8", newline="\n")
     Path("assets/snake.svg").write_text(snake, encoding="utf-8", newline="\n")
     Path("assets/snake-still.svg").write_text(still, encoding="utf-8", newline="\n")
-    Path("assets/calendar-3d.svg").write_text(desktop_grid, encoding="utf-8", newline="\n")
-    Path("assets/calendar-3d-mobile.svg").write_text(mobile_grid, encoding="utf-8", newline="\n")
     readme.write_text(content, encoding="utf-8", newline="\n")

@@ -29,15 +29,7 @@
 
 <p align="center">
 <img src="./assets/stats.svg" width="414" alt="GitHub statistics for the last 365 days, public repositories and stars">
-<img src="./assets/streak.svg" width="414" alt="Current and longest contribution streaks, with the last seven days’ contribution total">
 </p>
-
-![Daily contributions over the last 30 complete days](./assets/activity.svg)
-
-<picture>
-  <source media="(max-width: 760px)" srcset="./assets/calendar-3d-mobile.svg">
-  <img src="./assets/calendar-3d.svg" width="980" alt="3D contribution calendar for the past 365 days. Taller, brighter red columns show days with more contributions.">
-</picture>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/snake-still.svg">
